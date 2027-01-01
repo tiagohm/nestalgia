@@ -20,7 +20,7 @@ dependencyResolutionManagement {
             library("xz", "org.tukaani:xz:1.12")
             library("xml", "com.fasterxml.jackson.dataformat:jackson-dataformat-xml:2.22.4")
             library("exposed-core", "org.jetbrains.exposed:exposed-core:0.61.0")
-            library("exposed-jdbc", "org.jetbrains.exposed:exposed-jdbc:0.61.0")
+            library("exposed-jdbc", "org.jetbrains.exposed:exposed-jdbc:1.6.2")
             library("sqlite", "org.xerial:sqlite-jdbc:3.54.1.0")
             library("logback", "ch.qos.logback:logback-classic:1.6.6")
             library("kotest-assertions-core", "io.kotest:kotest-assertions-core:6.2.6")
